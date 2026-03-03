@@ -1,2 +1,2 @@
 # Powerapps-Labs
-Here I will save all the code for my PowerApps applications created through code.
+This repository stores all source code for my PowerApps solutions developed programmatically using technologies such as Node.js, TypeScript, JavaScript, and PowerApps Component Framework (PCF).
